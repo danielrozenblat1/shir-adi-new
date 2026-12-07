@@ -60,7 +60,7 @@ const NavBarNew = () => {
     }
   };
 
-  const menuItems = ['קורס החלקות' ,'החלקה ביתית', 'שאלות תשובות', 'מי אני'];
+  const menuItems = ['קורס החלקות', 'שאלות תשובות', 'מי אני'];
 
   return (
     <nav className={`${styles.navbar} ${isSticky ? styles.sticky : ''}`}>
